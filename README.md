@@ -22,7 +22,7 @@ No complicated audio routing. No virtual audio devices. No unnecessary distracti
 
 ## Download
 
-**[Download BetterMute for Windows x64 (installer.exe)](https://github.com/elitecdog/bettermute-releases/releases/latest/download/installer.exe)**
+**[Download BetterMute for Windows x64 (BetterMuteInstaller.exe)](https://github.com/elitecdog/bettermute-releases/releases/latest/download/BetterMuteInstaller.exe)**
 
 Run the installer with an internet connection. Run it again to check for updates. BetterMute keeps your settings and starts in the system tray when you sign in.
 
