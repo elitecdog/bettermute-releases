@@ -9,7 +9,7 @@ Whether you're in a loading screen, watching an unskippable cinematic, or simply
 ## Features
 
 - **Mute Selected** — Choose exactly which applications to silence.
-- **Keep One On** — Mute everything except your preferred application.
+- **Don't Mute Selected** — Keep any number of selected apps audible and mute everything else.
 - **Games Mute** — Automatically detect and mute games with a press of a button, without manually adding each one.
 - **Custom Keybinds** — Assign keyboard shortcuts or gaming mouse side buttons.
 - **Smart Audio Restoration** — Restore your previous mute states with a single press.
@@ -34,4 +34,12 @@ Run the installer with an internet connection. Run it again to check for updates
 2. Choose your mute mode and shortcut, then click **Save settings**.
 3. Press your shortcut to mute. Press it again to restore audio.
 
+The first time you choose **Don't Mute Selected**, BetterMute selects Discord if it's open. Save your settings to remember both lists. Leaving this list empty mutes all eligible apps when you press the shortcut.
+
 Closing the window keeps the shortcut active. Choose **Exit Better Mute** to quit completely.
+
+## Open source
+
+BetterMute is available under the [MIT License](https://github.com/elitecdog/bettermute/blob/main/LICENSE).
+
+[Source code](https://github.com/elitecdog/bettermute) · [Build instructions](https://github.com/elitecdog/bettermute/blob/main/DEVELOPMENT.md) · [Report an issue](https://github.com/elitecdog/bettermute/issues)
